@@ -35,7 +35,9 @@ jobs:
       - name: Clone Official Example Mods (Touch Controls + Ultrawide)
         run: |
           git clone --recursive https://github.com/RSDKModding/RSDKv5-Example-Mods.git external-mods
-
+          git clone https://github.com/RSDKModding/RSDKv5-GameAPI.git external-mods/GameAPI
+          cp -r external-mods/GameAPI external-mods/ManiaTouchControls/GameAPI
+          cp -r external-mods/GameAPI external-mods/UltrawideMania/GameAPI
       - name: Create Android JNI Symlinks (Game + Mods)
         run: |
           ROOT_DIR=$(pwd)
@@ -74,3 +76,6 @@ jobs:
           path: |
             dependencies/RSDKv5/android/app/build/outputs/apk/debug/*.apk
             out-mods/GLShaders
+
+       
+       
