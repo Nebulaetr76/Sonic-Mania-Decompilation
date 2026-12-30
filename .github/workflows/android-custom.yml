@@ -60,7 +60,7 @@ jobs:
       - name: Package GLShaders Mod Folder
         run: |
           mkdir -p out-mods/GLShaders/Data
-          cp -r dependencies/RSDKv5/Shaders out-mods/GLShaders/Data/Shaders
+          cp -r dependencies/RSDKv5/RSDKv5/Shaders out-mods/GLShaders/Data/Shaders
           cat << 'EOF' > out-mods/GLShaders/mod.ini
           Name=GLShaders
           Description=GL3 shaders
